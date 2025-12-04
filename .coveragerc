@@ -1,0 +1,6 @@
+[run]
+source = enterpriseswe
+omit = 
+    tests/*
+    autoapp.py
+
